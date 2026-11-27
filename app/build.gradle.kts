@@ -24,12 +24,18 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
-            // No release key yet: sign with the debug key so the APK installs.
-            signingConfig = signingConfigs.getByName("debug")
+            // Built unsigned: tools/sign_release.ps1 signs it with the release key (the same as Lemon and
+            // CapyPS5). Every release must use that key, or Android won't install it as an update.
         }
         debug {
             applicationIdSuffix = ".debug"
         }
+    }
+
+    lint {
+        // False positive: lint doesn't see that MainActivity (a ComponentActivity) is an Activity, and
+        // fails the release build. The other release checks stay on.
+        disable += "Instantiatable"
     }
 
     compileOptions {

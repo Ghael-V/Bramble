@@ -210,6 +210,12 @@ L1/R1 cambian de sección.
 El APK queda en `app/build/outputs/apk/debug/app-debug.apk` (paquete `dev.bramble.frontend.debug`).
 Usa el JBR de Android Studio (`gradle.properties`) y el SDK de `local.properties`.
 
+**Release:** `assembleRelease` genera `app-release-unsigned.apk`, sin firmar y reducido con R8. Se
+firma con la clave de release, la misma que Lemon y CapyPS5. El script local `tools/sign_release.ps1`
+(no se publica, igual que en CapyPS5) compila, pide la contraseña del almacén de claves una vez y
+deja `dist/Bramble-vX.Y.Z.apk`, el nombre que busca el actualizador. Todas las versiones tienen que
+ir firmadas con esa clave.
+
 ## Licencia
 
 [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), igual que Kiwi360

@@ -14,3 +14,7 @@ docs/handoff/
 CLAUDE.md
 AGENTS.md
 .codex/
+
+# Signed release APKs, and local tools with local paths (the signing script): never published.
+dist/
+tools/
