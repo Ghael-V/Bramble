@@ -28,7 +28,7 @@ Los emuladores que reciben rutas necesitan su propio permiso de acceso a todos l
 ## Nombres e iconos
 
 Los iconos de Switch y Xbox 360 van cifrados dentro del juego, así que los pide a los emuladores, que
-publican un proveedor de solo lectura `<paquete>.library` (contratos en `docs/handoff/`):
+publican un proveedor de solo lectura `<paquete>.library`:
 
 | Emulador | Cómo identifica el juego |
 |---|---|
@@ -70,8 +70,7 @@ release no las actualiza.
 
 ## Lo que guarda cada emulador
 
-Los mismos proveedores dan más datos de cada juego (`docs/handoff/2026-11-26_bramble_extras.md` y
-las respuestas de cada emulador). Bramble pregunta a todas las versiones instaladas de cada emulador
+Los mismos proveedores dan más datos de cada juego. Bramble pregunta a todas las versiones instaladas de cada emulador
 y usa la primera que conoce el juego. Si no es la que lanza, la ficha dice cuál es (por ejemplo
 `dev.lemon.lemon_emulator.nightly`). Cada parte sale solo si el emulador la ofrece:
 

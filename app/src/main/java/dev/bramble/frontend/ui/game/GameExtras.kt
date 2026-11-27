@@ -109,7 +109,7 @@ private class Extras(
 )
 
 /**
- * What the emulator keeps about this game (docs/handoff/2026-11-26_bramble_extras.md): its time,
+ * What the emulator keeps about this game: its time,
  * its settings screen, the save, achievements and screenshots. Each part shows only when the
  * emulator offers it.
  */

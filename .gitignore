@@ -5,3 +5,12 @@ app/build/
 local.properties
 *.iml
 .idea/
+
+# Internal notes between the agents of Bramble and the emulators: never published.
+docs/handoff/
+
+# AI assistant files
+.claude/
+CLAUDE.md
+AGENTS.md
+.codex/

@@ -41,7 +41,7 @@ data class ProviderKey(val emulatorId: String, val pkg: String, val param: Strin
     val authority get() = "$pkg.library"
 }
 
-/** What one emulator counts for one game, from its `title` row (docs/handoff/2026-11-26_bramble_extras.md). */
+/** What one emulator counts for one game, from its `title` row. */
 data class EmuGameStats(
     val key: ProviderKey,
     val playSeconds: Long? = null,
@@ -73,8 +73,8 @@ data class Screenshot(val uri: String, val takenAt: Long, val width: Int, val he
 data class TitleRow(val info: TitleInfo, val stats: EmuGameStats)
 
 /**
- * Reads the read-only `<package>.library` providers the emulators publish for frontends
- * (docs/handoff/2026-11-26_*.md). Every call is IPC; run it off the main thread.
+ * Reads the read-only `<package>.library` providers the emulators publish for frontends.
+ * Every call is IPC; run it off the main thread.
  */
 class TitleReader(private val resolver: ContentResolver, private val pm: PackageManager) {
 
