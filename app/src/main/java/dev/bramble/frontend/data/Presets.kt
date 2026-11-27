@@ -111,7 +111,17 @@ object Presets {
             apk = Regex("^CapyPS5-v[^-]*\\.apk$"),
             packageName = "org.capyps5.emulator",
         )
-        // Kiwi360 has no public release yet.
+        // Kiwi360's docs/RELEASE.md: each release carries Kiwi360-vX.Y.Z.apk, next to the LGPL source ZIP
+        // and the notices, which the APK pattern leaves out. The GitHub mirror is private for now.
+        "kiwi360" -> ReleaseSource(
+            apis = listOf(
+                "https://git.kiwi360.org/api/v1/repos/Kiwi360/Kiwi360/releases?limit=20",
+                "https://api.github.com/repos/Ghael-V/Kiwi360/releases?per_page=20",
+            ),
+            tag = Regex("^v\\d.*"),
+            apk = Regex("^Kiwi360-v[^-]*\\.apk$"),
+            packageName = "dev.kiwi360",
+        )
         else -> null
     }
 
@@ -193,7 +203,7 @@ object Presets {
             color = 0xFF84CC16,
             builtIn = true,
             revision = 1,
-            // No public release yet: no download button.
+            downloadUrl = "https://git.kiwi360.org/Kiwi360/Kiwi360/releases/latest",
         ),
     )
 }

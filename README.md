@@ -51,7 +51,7 @@ Dolphin, AetherSX2/NetherSX2, PPSSPP y un modo genérico; los extras admiten `{p
 
 ## Descargas y actualizaciones
 
-Si Lemon, Iron Lemon o CapyPS5 no están instalados, su tarjeta en **Emuladores** tiene
+Si Lemon, Iron Lemon, CapyPS5 o Kiwi360 no están instalados, su tarjeta en **Emuladores** tiene
 **Descargar**. Bramble busca la última release, descarga el APK, comprueba que instala el paquete
 del emulador y abre el instalador de Android, que siempre pide confirmación. La primera vez Android
 pide permitir a Bramble instalar apps.
@@ -61,9 +61,11 @@ pide permitir a Bramble instalar apps.
 | Lemon | `v*` en `git.lemon-emu.org/lemon/Lemon-Project` (GitHub de respaldo) | `Lemon-v*-standard.apk` → `dev.lemon.lemon_emulator` |
 | Iron Lemon | prereleases `ironlemon-v*` en el mismo repo | `IronLemon-v*-standard.apk` → `dev.ironlemon.ironlemon_emulator` |
 | CapyPS5 | `v*` en `git.capyps5.org/CapyPS5/CapyPS5` (GitHub de respaldo) | `CapyPS5-v*.apk` → `org.capyps5.emulator` |
+| Kiwi360 | `v*` en `git.kiwi360.org/Kiwi360/Kiwi360` (GitHub de respaldo cuando sea público) | `Kiwi360-v*.apk` → `dev.kiwi360` |
 
-Kiwi360 aún no tiene release. A los emuladores que añadas tú se les puede poner una página de
-descarga, que se abre en el navegador.
+Hasta que Kiwi360 publique su primera release, **Descargar** avisa de que no hay ninguna versión con
+APK. A los emuladores que añadas tú se les puede poner una página de descarga, que se abre en el
+navegador.
 
 **Bramble se actualiza solo**, igual que Lemon y CapyPS5. Con la misma búsqueda, la versión
 release de Bramble mira sus propias releases (`git.bramble-hub.org/Bramble/Bramble`, GitHub de

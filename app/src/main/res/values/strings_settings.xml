@@ -61,7 +61,7 @@
         <item quantity="other">%1$s have new versions</item>
     </plurals>
     <string name="settings_updates_up_to_date">All up to date · checked %1$s</string>
-    <string name="settings_updates_hint">Bramble, Lemon, Iron Lemon and CapyPS5. Bramble also checks on its own when it opens</string>
+    <string name="settings_updates_hint">Bramble, Lemon, Iron Lemon, CapyPS5 and Kiwi360. Bramble also checks on its own when it opens</string>
     <string name="settings_controls_header">CONTROLS</string>
     <string name="settings_control_dpad">D-pad / stick</string>
     <string name="settings_control_dpad_action">Move</string>
