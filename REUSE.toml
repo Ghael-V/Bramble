@@ -6,7 +6,7 @@
 version = 1
 
 [[annotations]]
-path = ["README.md", "LICENSE", "docs/**", ".gitignore", ".gitattributes", "gradle.properties"]
+path = ["README.md", "LICENSE", "docs/**", ".gitignore", ".gitattributes", "gradle.properties", "branding/*.png"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Bramble Project"
 SPDX-License-Identifier = "LicenseRef-PolyForm-Shield-1.0.0"

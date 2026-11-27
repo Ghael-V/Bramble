@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<defs>
+<linearGradient id="leaf" gradientUnits="userSpaceOnUse" x1="54" y1="40" x2="78" y2="26"><stop offset="0" stop-color="#4ADE80"/><stop offset="1" stop-color="#22C55E"/></linearGradient>
+<radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="44" cy="45" r="9"><stop offset="0" stop-color="#F0ABFC"/><stop offset="1" stop-color="#A21CAF"/></radialGradient>
+<radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="60" cy="45" r="9"><stop offset="0" stop-color="#F0ABFC"/><stop offset="1" stop-color="#A21CAF"/></radialGradient>
+<radialGradient id="g3" gradientUnits="userSpaceOnUse" cx="36" cy="57" r="9"><stop offset="0" stop-color="#E879F9"/><stop offset="1" stop-color="#86198F"/></radialGradient>
+<radialGradient id="g4" gradientUnits="userSpaceOnUse" cx="52" cy="57" r="9"><stop offset="0" stop-color="#F0ABFC"/><stop offset="1" stop-color="#9D174D"/></radialGradient>
+<radialGradient id="g5" gradientUnits="userSpaceOnUse" cx="68" cy="57" r="9"><stop offset="0" stop-color="#E879F9"/><stop offset="1" stop-color="#86198F"/></radialGradient>
+<radialGradient id="g6" gradientUnits="userSpaceOnUse" cx="44" cy="69" r="9"><stop offset="0" stop-color="#E879F9"/><stop offset="1" stop-color="#701A75"/></radialGradient>
+<radialGradient id="g7" gradientUnits="userSpaceOnUse" cx="60" cy="69" r="9"><stop offset="0" stop-color="#E879F9"/><stop offset="1" stop-color="#701A75"/></radialGradient>
+</defs>
+
+<path fill="url(#leaf)" d="M54,36 C60,26 72,24 78,27 C75,35 66,41 54,40 Z"/>
+<path fill="#16A34A" d="M53,36 C51,31 47,28 42,28 C43,33 47,37 53,38 Z"/>
+<circle cx="46" cy="48" r="7" fill="url(#g1)"/><circle cx="62" cy="48" r="7" fill="url(#g2)"/>
+<circle cx="38" cy="60" r="7" fill="url(#g3)"/><circle cx="54" cy="60" r="7" fill="url(#g4)"/><circle cx="70" cy="60" r="7" fill="url(#g5)"/>
+<circle cx="46" cy="72" r="7" fill="url(#g6)"/><circle cx="62" cy="72" r="7" fill="url(#g7)"/>
+</svg>
