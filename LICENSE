@@ -1,0 +1,27 @@
+Bramble
+Copyright 2026 Bramble Project
+
+Bramble's code is licensed under the PolyForm Shield License 1.0.0:
+https://polyformproject.org/licenses/shield/1.0.0
+
+Required Notice: Copyright 2026 Bramble Project (https://bramble-hub.org)
+
+This covers everything in this repository. SPDX has no identifier of its own
+for this license; use "LicenseRef-PolyForm-Shield-1.0.0".
+
+The full text is in LICENSES/LicenseRef-PolyForm-Shield-1.0.0.txt. Each source
+file names its license in an SPDX header; REUSE.toml covers the rest.
+
+Exceptions, which keep their own license:
+- The Gradle wrapper (gradlew, gradlew.bat and gradle/wrapper/), by Gradle,
+  under the Apache License 2.0 (LICENSES/Apache-2.0.txt).
+- The libraries Bramble is built with (AndroidX, Jetpack Compose, Kotlin and
+  kotlinx), under the Apache License 2.0. Gradle downloads them; they are not
+  part of this repository.
+
+Lemon, Iron Lemon, CapyPS5 and Kiwi360 are separate apps with their own
+licenses. Bramble only opens them.
+
+Nintendo Switch is a trademark of Nintendo, PlayStation of Sony Interactive
+Entertainment and Xbox of Microsoft. Bramble is not affiliated with or
+endorsed by any of them.

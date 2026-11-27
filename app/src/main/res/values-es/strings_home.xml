@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <!-- Inicio -->
+    <string name="home_greeting_morning">Buenos días</string>
+    <string name="home_greeting_afternoon">Buenas tardes</string>
+    <string name="home_greeting_evening">Buenas noches</string>
+    <plurals name="home_games_count">
+        <item quantity="one">%1$d juego</item>
+        <item quantity="many">%1$d juegos</item>
+        <item quantity="other">%1$d juegos</item>
+    </plurals>
+    <plurals name="home_emulators_installed">
+        <item quantity="one">%1$d emulador instalado</item>
+        <item quantity="many">%1$d emuladores instalados</item>
+        <item quantity="other">%1$d emuladores instalados</item>
+    </plurals>
+    <string name="home_random">¿A qué juego?</string>
+    <string name="home_now_playing">Jugando ahora</string>
+    <string name="home_now_playing_subtitle">Los que marcaste como «Jugando»</string>
+    <string name="home_continue">Seguir jugando</string>
+    <string name="home_favorites">Favoritos</string>
+    <string name="home_recently_added">Añadidos hace poco</string>
+    <string name="home_hero_last">ÚLTIMA PARTIDA</string>
+    <string name="home_hero_new">NUEVO EN TU BIBLIOTECA</string>
+    <plurals name="home_plays">
+        <item quantity="one">%1$d partida</item>
+        <item quantity="many">%1$d partidas</item>
+        <item quantity="other">%1$d partidas</item>
+    </plurals>
+    <string name="home_play">Jugar</string>
+    <string name="home_play_with">Jugar con %1$s</string>
+    <string name="home_details">Detalles</string>
+    <string name="home_see_all">Ver todo</string>
+    <string name="home_welcome_title">Bienvenido a Bramble</string>
+    <string name="home_welcome_body">Todos tus emuladores en un solo sitio. Elige la carpeta de juegos de cada sistema y Bramble los encuentra y los abre con el emulador que prefieras.</string>
+    <string name="home_your_emulators">Tus emuladores</string>
+    <string name="home_your_emulators_subtitle">Abre cualquier emulador directamente</string>
+    <string name="home_emu_downloading">Descargando…</string>
+    <string name="home_emu_view_download">Ver descarga</string>
+    <string name="home_emu_new_version">Nueva versión %1$s</string>
+    <string name="home_emu_not_installed">No instalado</string>
+
+    <!-- Biblioteca -->
+    <string name="lib_sort_name">Nombre</string>
+    <string name="lib_sort_recent">Jugados hace poco</string>
+    <string name="lib_sort_time">Más tiempo jugado</string>
+    <string name="lib_sort_most">Más partidas</string>
+    <string name="lib_sort_added">Añadidos</string>
+    <plurals name="lib_count">
+        <item quantity="one">%1$d de %2$d juego</item>
+        <item quantity="many">%1$d de %2$d juegos</item>
+        <item quantity="other">%1$d de %2$d juegos</item>
+    </plurals>
+    <string name="lib_search">Buscar</string>
+    <string name="lib_clear">Borrar</string>
+    <string name="lib_sort">Ordenar</string>
+    <string name="lib_no_games_filter">No hay juegos con este filtro</string>
+    <string name="lib_edit_collection">Editar colección</string>
+    <string name="lib_time_played">%1$s jugado</string>
+    <string name="lib_empty_no_match">Ningún juego coincide</string>
+    <string name="lib_empty_no_games">Aún no hay juegos</string>
+    <string name="lib_empty_try_other">Prueba con otro filtro o búsqueda.</string>
+    <string name="lib_empty_add_folders">Añade la carpeta de juegos de cada sistema en Sistemas.</string>
+    <string name="lib_go_systems">Ir a Sistemas</string>
+
+    <!-- Raíz -->
+    <string name="root_game_gone">Ese juego ya no está en la biblioteca</string>
+    <string name="root_scanning">Buscando juegos de %1$s</string>
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <!-- Stats -->
+    <string name="stats_title">Stats</string>
+    <string name="stats_subtitle">Your play time across all emulators</string>
+    <string name="stats_banner_title">Approximate tracking</string>
+    <string name="stats_banner_body">Without usage access, Bramble counts from when you open a game until you come back, even if the emulator isn\'t on screen. With the permission it counts only real play time.</string>
+    <string name="stats_banner_action">Grant usage access</string>
+    <string name="stats_empty_title">No sessions recorded yet</string>
+    <string name="stats_empty_body">Bramble starts counting from now: every game you open from here adds its time.</string>
+    <string name="stats_tile_time">Time played</string>
+    <string name="stats_tile_time_emus">+ emulators</string>
+    <string name="stats_tile_sessions">Sessions</string>
+    <plurals name="stats_tile_sessions_hint">
+        <item quantity="one">play</item>
+        <item quantity="other">plays</item>
+    </plurals>
+    <string name="stats_tile_games">Games</string>
+    <string name="stats_tile_games_hint">unique</string>
+    <string name="stats_tile_average">Average</string>
+    <string name="stats_tile_average_hint">per session</string>
+    <string name="stats_tile_streak">Streak</string>
+    <plurals name="stats_tile_streak_hint">
+        <item quantity="one">day in a row</item>
+        <item quantity="other">days in a row</item>
+    </plurals>
+    <string name="stats_activity">Activity</string>
+    <string name="stats_activity_weekly">Time per week · tap a bar</string>
+    <string name="stats_activity_daily">Time per day · tap a bar</string>
+    <string name="stats_in_last_weeks">in the last 12 weeks</string>
+    <string name="stats_in_total">in total</string>
+    <string name="stats_by_system">By system</string>
+    <string name="stats_by_emulator">By emulator</string>
+    <string name="stats_no_sessions_period">No sessions in this period</string>
+    <string name="stats_removed_system">Removed system</string>
+    <string name="stats_removed_emulator">Removed emulator</string>
+    <string name="stats_top_games">Most played</string>
+    <string name="stats_in_this_period">In this period</string>
+    <string name="stats_counted_by_emulator">counted by the emulator</string>
+    <plurals name="stats_sessions_in_bramble">
+        <item quantity="one">%1$d session in Bramble</item>
+        <item quantity="other">%1$d sessions in Bramble</item>
+    </plurals>
+    <string name="stats_recent">Latest sessions</string>
+    <string name="stats_recent_approx">≈ measured with the clock, no usage access</string>
+    <string name="stats_removed_game">Removed game</string>
+    <string name="stats_today">Today %1$s</string>
+    <string name="stats_yesterday">Yesterday %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_summary">%1$d games (%2$s) · %3$d systems · %4$d emulators</string>
+    <string name="settings_rescan_title">Rescan games</string>
+    <string name="settings_rescan_subtitle">Goes through every folder of every system</string>
+    <string name="settings_emulators_subtitle">Add, set up, or pick the installed version</string>
+    <string name="settings_updates_title">Check for emulator updates</string>
+    <string name="settings_updates_checking">Checking…</string>
+    <plurals name="settings_updates_available">
+        <item quantity="one">%1$s has a new version</item>
+        <item quantity="other">%1$s have new versions</item>
+    </plurals>
+    <string name="settings_updates_up_to_date">All up to date · checked %1$s</string>
+    <string name="settings_updates_hint">Lemon, Iron Lemon and CapyPS5. Bramble also checks on its own when it opens</string>
+    <string name="settings_controls_header">CONTROLS</string>
+    <string name="settings_control_dpad">D-pad / stick</string>
+    <string name="settings_control_dpad_action">Move</string>
+    <string name="settings_control_a_action">Open / play</string>
+    <string name="settings_control_b_action">Back</string>
+    <string name="settings_control_y_action">Favorite (on the game page)</string>
+    <string name="settings_control_shoulders_action">Switch section</string>
+    <string name="settings_launch_header">HOW GAMES ARE LAUNCHED</string>
+    <string name="settings_launch_body">Lemon and Iron Lemon receive the file with read permission (ACTION_VIEW content://). CapyPS5 receives the path to eboot.bin (extra launch_elf). Kiwi360 receives the path with the action dev.kiwi360.LAUNCH_GAME; versions that don\'t have it yet just open. Emulators that receive paths need their own all files access permission.</string>
+    <string name="settings_appearance_header">APPEARANCE</string>
+    <string name="settings_accent">Accent color</string>
+    <string name="settings_cover_size">Cover size</string>
+    <string name="settings_library_view">Library view</string>
+    <string name="settings_view_grid">Grid</string>
+    <string name="settings_view_carousel">Carousel</string>
+    <string name="settings_device_title">Battery and temperature on Home</string>
+    <string name="settings_device_subtitle">Handy on handhelds: warns you if the device gets hot</string>
+    <string name="settings_system_header">SYSTEM</string>
+    <string name="settings_home_title">Bramble as home screen</string>
+    <string name="settings_home_active">On: the home button opens Bramble</string>
+    <string name="settings_home_offered">Pick Bramble on the Android screen that just opened</string>
+    <string name="settings_home_off">Boots your console straight into Bramble</string>
+    <string name="settings_backup_header">BACKUP</string>
+    <string name="settings_backup_body">Systems, emulators, favorites, statuses, collections, stats and appearance in one file. Importing merges with what\'s already there. On a new device you\'ll need to pick your game folders again.</string>
+    <string name="settings_backup_export">Export</string>
+    <string name="settings_backup_import">Import</string>
+    <string name="settings_backup_filename">bramble-backup-%1$s.json</string>
+    <string name="settings_backup_saved">Backup saved</string>
+    <string name="settings_backup_save_failed">Couldn\'t save: %1$s</string>
+    <string name="settings_backup_imported">Backup imported: %1$s</string>
+    <string name="settings_backup_import_failed">Couldn\'t import: %1$s</string>
+
+    <!-- Community -->
+    <string name="community_title">Community</string>
+    <string name="community_body">Questions, compatibility and news about Lemon, Iron Lemon, CapyPS5 and Kiwi360 on our Discord.</string>
+    <string name="community_discord">Join our Discord</string>
+    <string name="community_support_header">SUPPORT THE PROJECT</string>
+    <string name="community_reminder_title">Enjoying Bramble?</string>
+    <string name="community_reminder_body">Join our Discord to keep up with Bramble, Lemon, Iron Lemon, CapyPS5 and Kiwi360. And if you\'d like to support the project, you can buy us a coffee.</string>
+    <string name="community_not_now">Not now</string>
+</resources>

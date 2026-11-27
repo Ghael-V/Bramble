@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<!-- Textos compartidos en español. Cada pantalla tiene su propio strings_<area>.xml. -->
+<resources>
+    <!-- Botones comunes -->
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_close">Cerrar</string>
+    <string name="common_delete">Borrar</string>
+    <string name="common_rename">Renombrar</string>
+    <string name="common_create">Crear</string>
+    <string name="common_retry">Reintentar</string>
+    <string name="common_download">Descargar</string>
+    <string name="common_open">Abrir</string>
+    <string name="common_add">Añadir</string>
+    <string name="common_edit">Editar</string>
+    <string name="common_reset">Restablecer</string>
+    <string name="common_back">Volver</string>
+    <string name="common_all">Todos</string>
+
+    <!-- Secciones -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_stats">Estadísticas</string>
+    <string name="tab_achievements">Logros</string>
+    <string name="tab_emulators">Emuladores</string>
+    <string name="tab_systems">Sistemas</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <!-- Estado del juego -->
+    <string name="status_pending">Pendiente</string>
+    <string name="status_playing">Jugando</string>
+    <string name="status_completed">Completado</string>
+    <string name="status_abandoned">Abandonado</string>
+
+    <!-- Tamaño de portadas -->
+    <string name="cover_small">Pequeñas</string>
+    <string name="cover_medium">Medianas</string>
+    <string name="cover_large">Grandes</string>
+
+    <!-- Periodos y duraciones -->
+    <string name="period_week">7 días</string>
+    <string name="period_month">30 días</string>
+    <string name="period_all">Siempre</string>
+    <string name="stats_week_of">Semana del %1$s</string>
+    <string name="duration_under_minute">menos de 1 min</string>
+
+    <!-- Tiempos relativos -->
+    <string name="when_never">Nunca</string>
+    <string name="when_now">Ahora mismo</string>
+    <string name="when_minutes">Hace %1$d min</string>
+    <string name="when_hours">Hace %1$d h</string>
+    <plurals name="when_days">
+        <item quantity="one">Hace %1$d día</item>
+        <item quantity="other">Hace %1$d días</item>
+    </plurals>
+
+    <!-- Discos -->
+    <string name="tag_discs">%1$d discos</string>
+    <string name="tag_disc">Disco %1$d</string>
+    <string name="tag_disc_of">Disco %1$d/%2$d</string>
+
+    <!-- Emuladores incluidos -->
+    <string name="emu_desc_lemon">Switch para Adreno y Mali</string>
+    <string name="emu_desc_ironlemon">Switch sobre Yuzu mainline</string>
+    <string name="emu_desc_capyps5">PS5 y PS4 con FEX</string>
+    <string name="emu_desc_kiwi360">Xbox 360 con Vulkan nativo</string>
+
+    <!-- Lanzar juegos -->
+    <string name="launch_no_emulator">No hay ningún emulador para este sistema</string>
+    <string name="launch_error">No se pudo abrir %1$s: %2$s</string>
+    <string name="launch_app_only">%1$s no permite abrir juegos desde fuera: se abrió la app</string>
+    <string name="launch_needs_path">%1$s necesita la ruta del archivo y esta carpeta no está en la memoria interna ni en la SD</string>
+    <string name="launch_old_build">Esta versión de %1$s no acepta juegos desde fuera: se abrió la app</string>
+    <string name="launch_not_installed">%1$s no está instalado</string>
+    <string name="launch_no_download_page">%1$s no tiene página de descarga</string>
+    <string name="launch_no_browser">No hay ningún navegador para abrir la descarga</string>
+    <string name="launch_no_launcher">%1$s no tiene pantalla de inicio</string>
+    <string name="launch_no_activity">No se encontró la actividad del emulador</string>
+    <string name="launch_not_allowed">El emulador no permite que otras apps lo abran así</string>
+
+    <!-- Accesos directos -->
+    <string name="shortcut_unsupported">Tu pantalla de inicio no admite accesos directos</string>
+    <string name="shortcut_confirm">Confirma el acceso directo en la pantalla de inicio</string>
+    <string name="shortcut_failed">No se pudo crear el acceso directo</string>
+
+    <!-- Descargas -->
+    <string name="download_no_release">No hay ninguna versión publicada con APK</string>
+    <string name="download_no_releases_list">No se pudo consultar las versiones</string>
+    <string name="download_incomplete">La descarga quedó incompleta</string>
+    <string name="download_save_failed">No se pudo guardar el APK</string>
+    <string name="download_wrong_apk">El APK descargado no es de %1$s</string>
+    <string name="download_failed">No se pudo descargar %1$s</string>
+
+    <!-- Archivos y copias -->
+    <string name="error_write_file">No se pudo escribir el archivo</string>
+    <string name="error_read_file">No se pudo leer el archivo</string>
+    <string name="backup_imported">%1$d juegos con datos, %2$d colecciones y %3$d sesiones</string>
+    <string name="backup_not_json">El archivo no es JSON</string>
+    <string name="backup_not_bramble">No es una copia de Bramble</string>
+    <string name="save_not_given">El emulador no dio la partida</string>
+</resources>

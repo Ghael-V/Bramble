@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <!-- Game detail -->
+    <string name="game_cover">Portada</string>
+    <string name="game_remove_cover">Quitar</string>
+    <string name="game_play">Jugar</string>
+    <string name="game_play_with">Jugar con %1$s</string>
+    <string name="game_favorite">Favorito</string>
+    <string name="game_favorite_y">Favorito (Y)</string>
+    <string name="game_shortcut">Acceso directo</string>
+    <string name="game_section_disc">DISCO</string>
+    <string name="game_section_status">ESTADO</string>
+    <string name="game_section_lists">COLECCIONES</string>
+    <string name="game_new_list_chip">+ Nueva colección</string>
+    <string name="game_section_emulator">EMULADOR</string>
+    <string name="game_no_emulator_assigned">Ningún emulador está asignado a este sistema. Añade uno en Emuladores.</string>
+    <string name="game_emu_not_installed">No instalado</string>
+    <string name="game_emu_chosen">Elegido para este juego</string>
+    <string name="game_emu_default">Predeterminado</string>
+    <string name="game_emu_use">Usar para este juego</string>
+    <string name="game_emu_back_default">Volver al predeterminado del sistema</string>
+    <string name="game_section_info">INFORMACIÓN</string>
+    <string name="game_info_played">Tiempo jugado</string>
+    <string name="game_info_in_bramble">En Bramble</string>
+    <plurals name="game_sessions">
+        <item quantity="one">%1$d partida</item>
+        <item quantity="other">%1$d partidas</item>
+    </plurals>
+    <string name="game_info_last">Última vez</string>
+    <string name="game_info_size">Tamaño</string>
+    <string name="game_info_file">Archivo</string>
+    <string name="game_info_path">Ruta</string>
+    <string name="game_info_path_none">Solo accesible mediante permiso de carpeta</string>
+    <string name="game_new_list_title">Nueva colección</string>
+    <string name="game_new_list_hint">Para viajar</string>
+
+    <!-- Emulator extras -->
+    <string name="extras_section_emu">EN %1$s</string>
+    <string name="extras_time">Tiempo</string>
+    <plurals name="extras_in_sessions">
+        <item quantity="one">en %1$d partida</item>
+        <item quantity="other">en %1$d partidas</item>
+    </plurals>
+    <string name="extras_save">Partida</string>
+    <string name="extras_save_info">%1$s · guardada %2$s</string>
+    <string name="extras_no_save">Sin partida guardada</string>
+    <string name="extras_game_settings">Ajustes del juego</string>
+    <string name="extras_backup">Copiar partida</string>
+    <string name="extras_restore">Restaurar copia</string>
+    <string name="extras_open_failed">No se pudo abrir %1$s</string>
+    <string name="extras_backup_saved">Copia de la partida guardada</string>
+    <string name="extras_backup_failed">No se pudo guardar la copia: %1$s</string>
+    <string name="extras_read_failed">No se pudo leer la partida: %1$s</string>
+    <string name="extras_restored">Partida restaurada en %1$s</string>
+    <string name="extras_emulator_fallback">el emulador</string>
+    <string name="extras_save_file_name">%1$s - partida %2$s.zip</string>
+    <plurals name="extras_view_all">
+        <item quantity="one">Ver los %1$d</item>
+        <item quantity="other">Ver los %1$d</item>
+    </plurals>
+    <string name="extras_screenshots">CAPTURAS · %1$d</string>
+    <string name="extras_shot_position">%1$d de %2$d</string>
+    <string name="extras_previous">Anterior</string>
+    <string name="extras_next">Siguiente</string>
+
+    <!-- Achievements and trophies -->
+    <string name="ach_word_trophies">Trofeos</string>
+    <string name="ach_word_achievements">Logros</string>
+    <string name="ach_grade_platinum">Platino</string>
+    <string name="ach_grade_gold">Oro</string>
+    <string name="ach_grade_silver">Plata</string>
+    <string name="ach_grade_bronze">Bronce</string>
+    <string name="ach_hidden_trophy">Trofeo oculto</string>
+    <string name="ach_hidden_achievement">Logro secreto</string>
+    <string name="ach_hidden_description">Se descubre al conseguirlo</string>
+    <string name="ach_locked">Pendientes</string>
+    <string name="ach_unlocked">Conseguidos</string>
+    <string name="ach_locked_one">Pendiente</string>
+    <string name="ach_unlocked_one">Conseguido</string>
+    <string name="ach_progress">%1$d / %2$d · %3$d %%</string>
+    <string name="ach_asking_emulator">Preguntando al emulador…</string>
+    <string name="ach_no_list">El emulador no ha dado la lista. Prueba a arrancar el juego una vez en él.</string>
+    <string name="ach_subtitle">Trofeos y logros que cuenta cada emulador</string>
+    <string name="ach_tile_unlocked_hint">de %1$d · %2$d %%</string>
+    <string name="ach_tile_games">Juegos</string>
+    <string name="ach_tile_games_hint">con logros</string>
+    <string name="ach_tile_completed">Completados</string>
+    <string name="ach_tile_completed_hint">al 100 %</string>
+    <string name="ach_tile_platinums">Platinos</string>
+    <plurals name="ach_trophy_hint">
+        <item quantity="one">trofeo</item>
+        <item quantity="other">trofeos</item>
+    </plurals>
+    <string name="ach_tile_points_hint">puntos</string>
+    <string name="ach_recent">Últimos conseguidos</string>
+    <string name="ach_by_game">Por juego</string>
+    <string name="ach_empty_title">Aún no hay logros</string>
+    <string name="ach_empty_body">CapyPS5 (juegos de PS5) y Kiwi360 los publican para Bramble en sus versiones nuevas. En Kiwi360 aparecen cuando el juego se ha arrancado una vez.</string>
+</resources>

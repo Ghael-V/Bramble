@@ -1,0 +1,7 @@
+# Text stays LF in the repo and on disk (gradlew must run on Linux); Windows scripts keep CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.webp binary
+*.apk binary

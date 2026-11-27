@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<!-- Shared text. Default language (English); Spanish is in values-es. Each screen has its own strings_<area>.xml. -->
+<resources>
+    <string name="app_name" translatable="false">Bramble</string>
+
+    <!-- Common buttons -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_close">Close</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_rename">Rename</string>
+    <string name="common_create">Create</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_download">Download</string>
+    <string name="common_open">Open</string>
+    <string name="common_add">Add</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_reset">Reset</string>
+    <string name="common_back">Back</string>
+    <string name="common_all">All</string>
+
+    <!-- Sections -->
+    <string name="tab_home">Home</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_achievements">Achievements</string>
+    <string name="tab_emulators">Emulators</string>
+    <string name="tab_systems">Systems</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Game status -->
+    <string name="status_pending">Backlog</string>
+    <string name="status_playing">Playing</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_abandoned">Dropped</string>
+
+    <!-- Cover sizes -->
+    <string name="cover_small">Small</string>
+    <string name="cover_medium">Medium</string>
+    <string name="cover_large">Large</string>
+
+    <!-- Stats periods and durations -->
+    <string name="period_week">7 days</string>
+    <string name="period_month">30 days</string>
+    <string name="period_all">All time</string>
+    <string name="stats_week_of">Week of %1$s</string>
+    <string name="duration_under_minute">less than 1 min</string>
+
+    <!-- Relative times: "Played 5 min ago" -->
+    <string name="when_never">Never</string>
+    <string name="when_now">Just now</string>
+    <string name="when_minutes">%1$d min ago</string>
+    <string name="when_hours">%1$d h ago</string>
+    <plurals name="when_days">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+
+    <!-- Discs -->
+    <string name="tag_discs">%1$d discs</string>
+    <string name="tag_disc">Disc %1$d</string>
+    <string name="tag_disc_of">Disc %1$d/%2$d</string>
+
+    <!-- Built-in emulators -->
+    <string name="emu_desc_lemon">Switch for Adreno and Mali</string>
+    <string name="emu_desc_ironlemon">Switch on Yuzu mainline</string>
+    <string name="emu_desc_capyps5">PS5 and PS4 with FEX</string>
+    <string name="emu_desc_kiwi360">Xbox 360 with native Vulkan</string>
+
+    <!-- Launching -->
+    <string name="launch_no_emulator">No emulator is set up for this system</string>
+    <string name="launch_error">Couldn\'t open %1$s: %2$s</string>
+    <string name="launch_app_only">%1$s can\'t open games from other apps, so the app was opened</string>
+    <string name="launch_needs_path">%1$s needs the file\'s path, and this folder isn\'t in internal storage or on the SD card</string>
+    <string name="launch_old_build">This version of %1$s doesn\'t accept games from other apps, so the app was opened</string>
+    <string name="launch_not_installed">%1$s isn\'t installed</string>
+    <string name="launch_no_download_page">%1$s has no download page</string>
+    <string name="launch_no_browser">There\'s no browser to open the download</string>
+    <string name="launch_no_launcher">%1$s has no home screen</string>
+    <string name="launch_no_activity">The emulator\'s screen wasn\'t found</string>
+    <string name="launch_not_allowed">The emulator doesn\'t let other apps open it this way</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_unsupported">Your home screen doesn\'t support shortcuts</string>
+    <string name="shortcut_confirm">Confirm the shortcut on your home screen</string>
+    <string name="shortcut_failed">Couldn\'t create the shortcut</string>
+
+    <!-- Downloads -->
+    <string name="download_no_release">There\'s no published version with an APK</string>
+    <string name="download_no_releases_list">Couldn\'t check the versions</string>
+    <string name="download_incomplete">The download didn\'t finish</string>
+    <string name="download_save_failed">Couldn\'t save the APK</string>
+    <string name="download_wrong_apk">The downloaded APK isn\'t %1$s</string>
+    <string name="download_failed">Couldn\'t download %1$s</string>
+
+    <!-- Files and backups -->
+    <string name="error_write_file">Couldn\'t write the file</string>
+    <string name="error_read_file">Couldn\'t read the file</string>
+    <string name="backup_imported">%1$d games with data, %2$d collections and %3$d sessions</string>
+    <string name="backup_not_json">The file isn\'t JSON</string>
+    <string name="backup_not_bramble">It isn\'t a Bramble backup</string>
+    <string name="save_not_given">The emulator didn\'t hand over the save</string>
+</resources>

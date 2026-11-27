@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <!-- EmulatorsScreen -->
+    <string name="emus_title">Emulators</string>
+    <string name="emus_intro">Bramble opens each game with its emulator. Add any other installed emulator and tell it how to receive games.</string>
+    <string name="emus_add">Add emulator</string>
+    <string name="emus_add_hint">RetroArch, Dolphin, AetherSX2, Winlator…</string>
+    <string name="emus_mode_content">Opens the file</string>
+    <string name="emus_mode_path">Opens by path</string>
+    <string name="emus_mode_app_only">Only opens the app</string>
+    <string name="emus_versions_installed">%1$d versions installed</string>
+    <string name="emus_new_version">New version %1$s available</string>
+    <string name="emus_allow_install_hint">Allow Bramble to install apps on the Android screen that just opened</string>
+    <string name="emus_downloaded_confirm">Downloaded: confirm the install on the Android screen</string>
+    <string name="emus_checking">Checking version…</string>
+    <string name="emus_downloading_pct">Downloading %1$d %%</string>
+    <string name="emus_downloading">Downloading…</string>
+    <string name="emus_allow_and_install">Allow and install</string>
+    <string name="emus_install_version">Install %1$s</string>
+    <string name="emus_update_to">Update to %1$s</string>
+    <string name="emus_configure">Configure</string>
+    <string name="emus_installed">INSTALLED</string>
+    <string name="emus_not_installed">NOT INSTALLED</string>
+
+    <!-- EmulatorEditor -->
+    <string name="emus_default_name">Emulator</string>
+    <string name="emus_tpl_generic">Generic file</string>
+    <string name="emus_editor_new">New emulator</string>
+    <string name="emus_editor_configure">Set up %1$s</string>
+    <string name="emus_label_template">TEMPLATE</string>
+    <string name="emus_label_app">APP</string>
+    <string name="emus_label_systems">SYSTEMS IT EMULATES</string>
+    <string name="emus_label_launch">HOW GAMES OPEN</string>
+    <string name="emus_label_extras">EXTRAS</string>
+    <string name="emus_label_color">COLOR</string>
+    <string name="emus_no_version_installed">No version installed. Packages Bramble recognizes:</string>
+    <string name="emus_version_used">Version Bramble uses</string>
+    <string name="emus_pick_installed_app">Pick an installed app</string>
+    <string name="emus_tap_to_pick">Tap to pick from the list</string>
+    <string name="emus_change">Change</string>
+    <string name="emus_name">Name</string>
+    <string name="emus_description">Description</string>
+    <string name="emus_download_page">Download page (optional)</string>
+    <string name="emus_download_page_hint">If it isn\'t installed, the Download button opens this page in the browser.</string>
+    <string name="emus_new_system">+ New system</string>
+    <string name="emus_chip_content">Opens the file (content://)</string>
+    <string name="emus_chip_extras">Passes the path in extras</string>
+    <string name="emus_chip_app_only">Only opens the app</string>
+    <string name="emus_mode_content_desc">The emulator receives an ACTION_VIEW with the file and read permission. Works with Lemon, Iron Lemon, Eden, Yuzu, Citra, PPSSPP…</string>
+    <string name="emus_mode_extras_desc">Bramble opens an activity and passes it values. The emulator needs all-files access permission.</string>
+    <string name="emus_mode_app_only_desc">For emulators that don\'t accept games from outside: Bramble opens the app and you pick the game there.</string>
+    <string name="emus_activity">Activity (empty = launcher)</string>
+    <string name="emus_pick">Pick</string>
+    <string name="emus_no_activities">This app exposes no activities</string>
+    <string name="emus_action">Action (optional)</string>
+    <string name="emus_mime">MIME type</string>
+    <string name="emus_extras_values">Values: {path} file path · {dir} its folder · {uri} content:// · {name} file name · {title} title</string>
+    <string name="emus_key">Key</string>
+    <string name="emus_value">Value</string>
+    <string name="emus_remove">Remove</string>
+    <string name="emus_add_extra">Add extra</string>
+    <string name="emus_restart_title">Restart the emulator when opening a game</string>
+    <string name="emus_restart_desc">For apps that only read the game on startup.</string>
+    <string name="emus_pick_app_to_save">Pick the emulator app to be able to save.</string>
+    <string name="emus_remove_title">Remove %1$s?</string>
+    <string name="emus_remove_text">Bramble stops using it. The app and your games are not touched.</string>
+    <string name="emus_delete">Delete</string>
+    <string name="emus_picker_title">Pick the emulator</string>
+    <string name="emus_picker_search">Search apps</string>
+
+    <!-- SystemsScreen -->
+    <string name="systems_title">Systems</string>
+    <string name="systems_intro">Each system has its game folders and its default emulator.</string>
+    <string name="systems_scan_all">Scan everything for games</string>
+    <plurals name="systems_game_count">
+        <item quantity="one">%1$d game</item>
+        <item quantity="other">%1$d games</item>
+    </plurals>
+    <string name="systems_folders">FOLDERS</string>
+    <string name="systems_no_folders">No folders yet.</string>
+    <string name="systems_remove_folder">Remove folder</string>
+    <string name="systems_add_folder">Add folder</string>
+    <string name="systems_scan">Scan</string>
+    <string name="systems_default_emulator">DEFAULT EMULATOR</string>
+    <string name="systems_no_emulator">No emulator handles this system.</string>
+    <string name="systems_add">Add system</string>
+    <string name="systems_add_hint">GameCube, PS2, PSP, 3DS…</string>
+    <string name="systems_volume_internal">Internal</string>
+    <string name="systems_volume_sd">SD %1$s</string>
+    <string name="systems_editor_new">New system</string>
+    <string name="systems_editor_edit">Edit %1$s</string>
+    <string name="systems_name">Name</string>
+    <string name="systems_short">Abbreviation</string>
+    <string name="systems_extensions">Extensions</string>
+    <string name="systems_markers">Files that mark a folder as a game (optional)</string>
+    <string name="systems_color">COLOR</string>
+    <string name="systems_delete">Delete</string>
+    <string name="systems_delete_title">Delete %1$s?</string>
+    <string name="systems_delete_text">Its games disappear from Bramble. The files are not touched.</string>
+</resources>

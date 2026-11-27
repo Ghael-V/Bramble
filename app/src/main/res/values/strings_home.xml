@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <plurals name="home_games_count">
+        <item quantity="one">%1$d game</item>
+        <item quantity="other">%1$d games</item>
+    </plurals>
+    <plurals name="home_emulators_installed">
+        <item quantity="one">%1$d emulator installed</item>
+        <item quantity="other">%1$d emulators installed</item>
+    </plurals>
+    <string name="home_random">What should I play?</string>
+    <string name="home_now_playing">Now playing</string>
+    <string name="home_now_playing_subtitle">The ones you marked as “Playing”</string>
+    <string name="home_continue">Continue playing</string>
+    <string name="home_favorites">Favorites</string>
+    <string name="home_recently_added">Recently added</string>
+    <string name="home_hero_last">LAST PLAYED</string>
+    <string name="home_hero_new">NEW IN YOUR LIBRARY</string>
+    <plurals name="home_plays">
+        <item quantity="one">%1$d play</item>
+        <item quantity="other">%1$d plays</item>
+    </plurals>
+    <string name="home_play">Play</string>
+    <string name="home_play_with">Play with %1$s</string>
+    <string name="home_details">Details</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_welcome_title">Welcome to Bramble</string>
+    <string name="home_welcome_body">All your emulators in one place. Pick the games folder for each system and Bramble finds the games and opens them with the emulator you prefer.</string>
+    <string name="home_your_emulators">Your emulators</string>
+    <string name="home_your_emulators_subtitle">Open any emulator directly</string>
+    <string name="home_emu_downloading">Downloading…</string>
+    <string name="home_emu_view_download">View download</string>
+    <string name="home_emu_new_version">New version %1$s</string>
+    <string name="home_emu_not_installed">Not installed</string>
+
+    <!-- Library -->
+    <string name="lib_sort_name">Name</string>
+    <string name="lib_sort_recent">Recently played</string>
+    <string name="lib_sort_time">Most time played</string>
+    <string name="lib_sort_most">Most plays</string>
+    <string name="lib_sort_added">Recently added</string>
+    <plurals name="lib_count">
+        <item quantity="one">%1$d of %2$d game</item>
+        <item quantity="other">%1$d of %2$d games</item>
+    </plurals>
+    <string name="lib_search">Search</string>
+    <string name="lib_clear">Clear</string>
+    <string name="lib_sort">Sort</string>
+    <string name="lib_no_games_filter">No games match this filter</string>
+    <string name="lib_edit_collection">Edit collection</string>
+    <string name="lib_time_played">%1$s played</string>
+    <string name="lib_empty_no_match">No games match</string>
+    <string name="lib_empty_no_games">No games yet</string>
+    <string name="lib_empty_try_other">Try another filter or search.</string>
+    <string name="lib_empty_add_folders">Add the games folder for each system in Systems.</string>
+    <string name="lib_go_systems">Go to Systems</string>
+
+    <!-- Root -->
+    <string name="root_game_gone">That game is no longer in the library</string>
+    <string name="root_scanning">Scanning for %1$s games</string>
+</resources>

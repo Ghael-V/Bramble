@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<resources>
+    <style name="Theme.Bramble" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bramble_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <color name="bramble_bg">#FF0E0B14</color>
+    <color name="ic_launcher_background">#FF1A1024</color>
+</resources>

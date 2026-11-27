@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bramble Project -->
+<!-- SPDX-License-Identifier: LicenseRef-PolyForm-Shield-1.0.0 -->
+<!-- A bramble berry: a cluster of drupelets under a leaf. 108dp adaptive canvas, art inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- leaf -->
+    <path android:pathData="M54,36 C60,26 72,24 78,27 C75,35 66,41 54,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="40"
+                android:endX="78" android:endY="26"
+                android:startColor="#FF4ADE80" android:endColor="#FF22C55E" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FF16A34A" android:pathData="M53,36 C51,31 47,28 42,28 C43,33 47,37 53,38 Z" />
+    <!-- drupelets -->
+    <group>
+        <path android:pathData="M46,48m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="44" android:centerY="45" android:gradientRadius="9"
+                    android:startColor="#FFF0ABFC" android:endColor="#FFA21CAF" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M62,48m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="60" android:centerY="45" android:gradientRadius="9"
+                    android:startColor="#FFF0ABFC" android:endColor="#FFA21CAF" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M38,60m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="36" android:centerY="57" android:gradientRadius="9"
+                    android:startColor="#FFE879F9" android:endColor="#FF86198F" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M54,60m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="52" android:centerY="57" android:gradientRadius="9"
+                    android:startColor="#FFF0ABFC" android:endColor="#FF9D174D" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M70,60m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="68" android:centerY="57" android:gradientRadius="9"
+                    android:startColor="#FFE879F9" android:endColor="#FF86198F" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M46,72m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="44" android:centerY="69" android:gradientRadius="9"
+                    android:startColor="#FFE879F9" android:endColor="#FF701A75" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M62,72m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="60" android:centerY="69" android:gradientRadius="9"
+                    android:startColor="#FFE879F9" android:endColor="#FF701A75" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
