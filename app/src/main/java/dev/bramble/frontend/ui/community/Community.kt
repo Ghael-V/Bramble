@@ -26,6 +26,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Coffee
 import androidx.compose.material.icons.outlined.Forum
+import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.VolunteerActivism
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -57,6 +58,7 @@ object Community {
     const val DISCORD = "https://discord.com/invite/PEE7Q5TVM5"
     const val KOFI = "https://ko-fi.com/LemonProject"
     const val BUY_ME_A_COFFEE = "https://buymeacoffee.com/ghael"
+    const val WEBSITE = "https://bramble-hub.org"
 
     /** The reminder shows on every Nth time the user opens Bramble. */
     const val REMINDER_EVERY = 10
@@ -93,6 +95,11 @@ private fun LinkButton(
 fun DiscordButton(modifier: Modifier = Modifier) =
     LinkButton(stringResource(R.string.community_discord), Icons.Outlined.Forum, DiscordBlurple, Color.White, Community.DISCORD, modifier)
 
+/** Bramble's website, in the language the site picks for the user. */
+@Composable
+fun WebsiteButton(modifier: Modifier = Modifier) =
+    LinkButton("bramble-hub.org", Icons.Outlined.Language, Bramble.SurfaceHigher, Bramble.Text, Community.WEBSITE, modifier)
+
 @Composable
 fun KofiButton(modifier: Modifier = Modifier) =
     LinkButton("Ko-fi", Icons.Outlined.VolunteerActivism, KofiRed, Color.White, Community.KOFI, modifier)
@@ -116,7 +123,10 @@ fun CommunityCard(modifier: Modifier = Modifier) {
             style = MaterialTheme.typography.bodyMedium, color = Bramble.TextDim,
         )
         Spacer(Modifier.height(12.dp))
-        DiscordButton()
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            DiscordButton()
+            WebsiteButton()
+        }
         Spacer(Modifier.height(18.dp))
         Text(stringResource(R.string.community_support_header), style = MaterialTheme.typography.labelSmall, color = Bramble.TextFaint)
         Spacer(Modifier.height(8.dp))

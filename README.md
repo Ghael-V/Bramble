@@ -4,6 +4,9 @@ Frontend para Android que reúne todos los emuladores en una sola biblioteca: Le
 CapyPS5 y Kiwi360 de serie, y cualquier otro emulador instalado que se añada desde la app.
 Pensado para consolas portátiles (AYN Odin 3): todo se maneja con el mando.
 
+Web: [bramble-hub.org](https://bramble-hub.org) · Código: [git.bramble-hub.org/Bramble/Bramble](https://git.bramble-hub.org/Bramble/Bramble)
+(espejo en [GitHub](https://github.com/Ghael-V/Bramble))
+
 ## Cómo funciona
 
 - **Sistemas** (Switch, PS5/PS4, Xbox 360 y los que añadas): cada uno tiene sus carpetas de juegos
@@ -157,8 +160,8 @@ sesiones se guardan en `sessions.json`.
 
 ## Comunidad
 
-Inicio y Ajustes tienen el botón del Discord y, aparte, los de Ko-fi y Buy Me a Coffee (los mismos
-enlaces que las webs de Lemon y CapyPS5). Cada 10 aperturas de Bramble sale una tarjeta que los
+Inicio y Ajustes tienen los botones del Discord y de la web (bramble-hub.org) y, aparte, los de Ko-fi
+y Buy Me a Coffee (los mismos enlaces que las webs de Lemon y CapyPS5). Cada 10 aperturas de Bramble sale una tarjeta que los
 recuerda. Solo cuentan las aperturas reales: no volver de un juego ni que Android restaure Bramble.
 
 ## Idiomas
