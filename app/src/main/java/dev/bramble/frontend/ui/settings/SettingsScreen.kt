@@ -32,6 +32,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -58,6 +62,9 @@ fun SettingsScreen() {
     val games by a.repo.games.collectAsStateWithLifecycle()
     val platforms by a.repo.platforms.collectAsStateWithLifecycle()
     val emulators by a.repo.emulators.collectAsStateWithLifecycle()
+    val selfUpdate by a.repo.selfUpdate.collectAsStateWithLifecycle()
+    var selfUpdateOpen by remember { mutableStateOf(false) }
+    if (selfUpdateOpen) SelfUpdateDialog(onDismiss = { selfUpdateOpen = false })
 
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(start = 8.dp, end = 20.dp, top = 16.dp, bottom = 24.dp)
@@ -72,13 +79,23 @@ fun SettingsScreen() {
         ) {
             Image(painterResource(R.drawable.ic_launcher_foreground), null, Modifier.size(72.dp))
             Spacer(Modifier.width(12.dp))
-            Column {
+            Column(Modifier.weight(1f)) {
                 val context = LocalContext.current
-            Text("Bramble " + (a.repo.apps.versionName(context.packageName) ?: ""), style = MaterialTheme.typography.titleLarge)
+                Text("Bramble " + (a.repo.apps.versionName(context.packageName) ?: ""), style = MaterialTheme.typography.titleLarge)
                 Text(
                     stringResource(R.string.settings_summary, games.size, formatSize(games.sumOf { it.sizeBytes }), platforms.size, emulators.size),
                     style = MaterialTheme.typography.bodyMedium, color = Bramble.TextDim,
                 )
+            }
+            selfUpdate?.let { u ->
+                Spacer(Modifier.width(12.dp))
+                FocusSurface({ selfUpdateOpen = true }, shape = RoundedCornerShape(50), color = Bramble.Berry, glow = Color.White) {
+                    Row(Modifier.padding(horizontal = 18.dp, vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Outlined.SystemUpdate, null, Modifier.size(19.dp), tint = Color.White)
+                        Spacer(Modifier.width(8.dp))
+                        Text(stringResource(R.string.self_update_button, u.tag), style = MaterialTheme.typography.labelLarge, color = Color.White)
+                    }
+                }
             }
         }
 
@@ -92,15 +109,22 @@ fun SettingsScreen() {
             stringResource(R.string.settings_updates_title),
             when {
                 checking -> stringResource(R.string.settings_updates_checking)
-                updates.isNotEmpty() -> pluralStringResource(
-                    R.plurals.settings_updates_available, updates.size,
-                    updates.keys.mapNotNull { id -> emulators.firstOrNull { it.id == id }?.name }.joinToString(", "),
-                )
+                updates.isNotEmpty() || selfUpdate != null -> {
+                    val names = listOfNotNull("Bramble".takeIf { selfUpdate != null }) +
+                        updates.keys.mapNotNull { id -> emulators.firstOrNull { it.id == id }?.name }
+                    pluralStringResource(R.plurals.settings_updates_available, names.size, names.joinToString(", "))
+                }
                 last > 0 -> stringResource(R.string.settings_updates_up_to_date, formatWhen(last).replaceFirstChar { it.lowercase() })
                 else -> stringResource(R.string.settings_updates_hint)
             },
             Icons.Outlined.SystemUpdate,
-        ) { if (updates.isNotEmpty()) a.goTo(Tab.Emulators) else a.repo.checkUpdates(force = true) }
+        ) {
+            when {
+                selfUpdate != null -> selfUpdateOpen = true
+                updates.isNotEmpty() -> a.goTo(Tab.Emulators)
+                else -> a.repo.checkUpdates(force = true)
+            }
+        }
 
         Appearance()
         HomeAndBackup()

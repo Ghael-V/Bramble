@@ -54,14 +54,14 @@
     <string name="settings_rescan_title">Buscar juegos de nuevo</string>
     <string name="settings_rescan_subtitle">Recorre todas las carpetas de todos los sistemas</string>
     <string name="settings_emulators_subtitle">Añadir, configurar o elegir la versión instalada</string>
-    <string name="settings_updates_title">Buscar actualizaciones de los emuladores</string>
+    <string name="settings_updates_title">Buscar actualizaciones</string>
     <string name="settings_updates_checking">Buscando…</string>
     <plurals name="settings_updates_available">
         <item quantity="one">%1$s tiene una versión nueva</item>
         <item quantity="other">%1$s tienen versiones nuevas</item>
     </plurals>
     <string name="settings_updates_up_to_date">Todo al día · comprobado %1$s</string>
-    <string name="settings_updates_hint">Lemon, Iron Lemon y CapyPS5. Bramble también lo comprueba solo al abrirse</string>
+    <string name="settings_updates_hint">Bramble, Lemon, Iron Lemon y CapyPS5. Bramble también lo comprueba solo al abrirse</string>
     <string name="settings_controls_header">CONTROLES</string>
     <string name="settings_control_dpad">Cruceta / stick</string>
     <string name="settings_control_dpad_action">Moverse</string>
@@ -102,4 +102,17 @@
     <string name="community_reminder_title">¿Te está gustando Bramble?</string>
     <string name="community_reminder_body">Únete a nuestro Discord para estar al día de Bramble, Lemon, Iron Lemon, CapyPS5 y Kiwi360. Y si quieres apoyar el proyecto, puedes invitarnos a un café.</string>
     <string name="community_not_now">Ahora no</string>
+
+    <!-- Actualización de Bramble -->
+    <string name="self_update_title">Nueva versión de Bramble</string>
+    <string name="self_update_versions">Ya está la %1$s (tienes la %2$s)</string>
+    <string name="self_update_button">Actualizar a la %1$s</string>
+    <string name="self_update_download">Descargar</string>
+    <string name="self_update_install">Instalar</string>
+    <string name="self_update_later">Más tarde</string>
+    <string name="self_update_skip">Saltar esta versión</string>
+    <string name="self_update_checking">Preparando la descarga…</string>
+    <string name="self_update_downloading">Descargando… %1$d %%</string>
+    <string name="self_update_installer">Confirma la actualización en el instalador de Android.</string>
+    <string name="self_update_permission">Permite a Bramble instalar apps en la pantalla que se ha abierto y vuelve.</string>
 </resources>

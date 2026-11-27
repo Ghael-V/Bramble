@@ -65,7 +65,23 @@ pide permitir a Bramble instalar apps.
 Kiwi360 aún no tiene release. A los emuladores que añadas tú se les puede poner una página de
 descarga, que se abre en el navegador.
 
-**Actualizaciones:** al abrirse (y como mucho cada 6 h mientras sigue abierto), o desde
+**Bramble se actualiza solo**, igual que Lemon y CapyPS5. Con la misma búsqueda, la versión
+release de Bramble mira sus propias releases (`git.bramble-hub.org/Bramble/Bramble`, GitHub de
+respaldo). Si hay una nueva, al abrirse sale un aviso con las novedades de la release y los botones
+**Descargar**, **Más tarde** y **Saltar esta versión**. Descarga con progreso, comprueba que el APK es
+de verdad Bramble (`dev.bramble.frontend`) y abre el instalador de Android. Una versión saltada no se
+vuelve a ofrecer al abrir, pero Ajustes la sigue enseñando, con un punto en la barra y el botón
+**Actualizar a la vX** junto a la versión. Las builds debug son otro paquete y no se actualizan solas.
+
+Cada release de Bramble lleva:
+- etiqueta `vX.Y.Z`, sin marcar como prerelease;
+- el APK como `Bramble-vX.Y.Z.apk`;
+- las novedades en la descripción (Markdown sencillo; el aviso lo enseña como texto).
+
+Todas tienen que ir firmadas con **la misma clave**: Android no instala una actualización firmada con
+otra.
+
+**Actualizaciones de los emuladores:** al abrirse (y como mucho cada 6 h mientras sigue abierto), o desde
 **Ajustes → Buscar actualizaciones**, Bramble compara la versión instalada del paquete de la
 release con la última publicada. Si hay una nueva, sale un punto en **Emuladores** y el botón
 **Actualizar a vX**. Las versiones nightly, debug, etc. no se comparan, porque el APK de la

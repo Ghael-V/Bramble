@@ -63,8 +63,26 @@ object Presets {
 
     private const val LEMON_RELEASES = "lemon/Lemon-Project/releases"
 
-    /** Where each built-in emulator publishes its APKs (Bramble downloads and updates them). */
+    /** Bramble's own id in the download and update maps, next to the emulators'. */
+    const val SELF_ID = "bramble"
+
+    /**
+     * Bramble's own releases: the release build updates itself from them, like Lemon and CapyPS5.
+     * Each release carries `Bramble-vX.Y.Z.apk`, signed with the same key as the one before.
+     */
+    val selfRelease = ReleaseSource(
+        apis = listOf(
+            "https://git.bramble-hub.org/api/v1/repos/Bramble/Bramble/releases?limit=20",
+            "https://api.github.com/repos/Ghael-V/Bramble/releases?per_page=20",
+        ),
+        tag = Regex("^v\\d.*"),
+        apk = Regex("^Bramble-v[^-]*\\.apk$"),
+        packageName = "dev.bramble.frontend",
+    )
+
+    /** Where each built-in emulator publishes its APKs (Bramble downloads and updates them), and Bramble itself. */
     fun releaseSource(emulatorId: String): ReleaseSource? = when (emulatorId) {
+        SELF_ID -> selfRelease
         "lemon" -> ReleaseSource(
             apis = listOf(
                 "https://git.lemon-emu.org/api/v1/repos/$LEMON_RELEASES?limit=50",

@@ -54,14 +54,14 @@
     <string name="settings_rescan_title">Rescan games</string>
     <string name="settings_rescan_subtitle">Goes through every folder of every system</string>
     <string name="settings_emulators_subtitle">Add, set up, or pick the installed version</string>
-    <string name="settings_updates_title">Check for emulator updates</string>
+    <string name="settings_updates_title">Check for updates</string>
     <string name="settings_updates_checking">Checking…</string>
     <plurals name="settings_updates_available">
         <item quantity="one">%1$s has a new version</item>
         <item quantity="other">%1$s have new versions</item>
     </plurals>
     <string name="settings_updates_up_to_date">All up to date · checked %1$s</string>
-    <string name="settings_updates_hint">Lemon, Iron Lemon and CapyPS5. Bramble also checks on its own when it opens</string>
+    <string name="settings_updates_hint">Bramble, Lemon, Iron Lemon and CapyPS5. Bramble also checks on its own when it opens</string>
     <string name="settings_controls_header">CONTROLS</string>
     <string name="settings_control_dpad">D-pad / stick</string>
     <string name="settings_control_dpad_action">Move</string>
@@ -102,4 +102,17 @@
     <string name="community_reminder_title">Enjoying Bramble?</string>
     <string name="community_reminder_body">Join our Discord to keep up with Bramble, Lemon, Iron Lemon, CapyPS5 and Kiwi360. And if you\'d like to support the project, you can buy us a coffee.</string>
     <string name="community_not_now">Not now</string>
+
+    <!-- Bramble's own update -->
+    <string name="self_update_title">New version of Bramble</string>
+    <string name="self_update_versions">%1$s is out (you have %2$s)</string>
+    <string name="self_update_button">Update to %1$s</string>
+    <string name="self_update_download">Download</string>
+    <string name="self_update_install">Install</string>
+    <string name="self_update_later">Later</string>
+    <string name="self_update_skip">Skip this version</string>
+    <string name="self_update_checking">Getting the download ready…</string>
+    <string name="self_update_downloading">Downloading… %1$d %%</string>
+    <string name="self_update_installer">Confirm the update in Android\'s installer.</string>
+    <string name="self_update_permission">Allow Bramble to install apps on the screen that just opened, then come back.</string>
 </resources>

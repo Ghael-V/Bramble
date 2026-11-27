@@ -273,6 +273,20 @@ fun BrambleRoot(
         if (reminder) {
             dev.bramble.frontend.ui.community.SupportReminder(onDismiss = { reminder = false })
         }
+        // Bramble's own update: offered once per start, after the reminder, unless the user skipped that release.
+        val selfUpdate by repo.selfUpdate.collectAsStateWithLifecycle()
+        var selfUpdateOffered by rememberSaveable { mutableStateOf(false) }
+        var selfUpdateOpen by rememberSaveable { mutableStateOf(false) }
+        LaunchedEffect(selfUpdate, reminder) {
+            val u = selfUpdate ?: return@LaunchedEffect
+            if (!reminder && !selfUpdateOffered && u.tag != repo.skippedSelfUpdate) {
+                selfUpdateOffered = true
+                selfUpdateOpen = true
+            }
+        }
+        if (selfUpdateOpen) {
+            dev.bramble.frontend.ui.settings.SelfUpdateDialog(onDismiss = { selfUpdateOpen = false })
+        }
     }
 }
 
@@ -325,6 +339,13 @@ private fun NavItem(tab: Tab, selected: Boolean, modifier: Modifier, onClick: ()
         if (tab == Tab.Emulators) {
             val updates by LocalActions.current.repo.updates.collectAsStateWithLifecycle()
             if (updates.isNotEmpty()) {
+                Box(Modifier.align(Alignment.TopEnd).padding(top = 8.dp, end = 14.dp).size(9.dp).clip(RoundedCornerShape(50)).background(Bramble.Leaf))
+            }
+        }
+        // And on Settings while Bramble itself has one.
+        if (tab == Tab.Settings) {
+            val self by LocalActions.current.repo.selfUpdate.collectAsStateWithLifecycle()
+            if (self != null) {
                 Box(Modifier.align(Alignment.TopEnd).padding(top = 8.dp, end = 14.dp).size(9.dp).clip(RoundedCornerShape(50)).background(Bramble.Leaf))
             }
         }

@@ -28,7 +28,8 @@ data class ReleaseSource(
     val prereleases: Boolean = false,
 )
 
-data class ReleaseApk(val tag: String, val name: String, val url: String, val size: Long)
+/** [notes] is the release's description, shown when Bramble offers its own update. */
+data class ReleaseApk(val tag: String, val name: String, val url: String, val size: Long, val notes: String = "")
 
 sealed interface DownloadState {
     data object Checking : DownloadState
@@ -68,7 +69,9 @@ class EmulatorDownloader(private val context: Context) {
         for (i in 0 until assets.length()) {
             val a = assets.getJSONObject(i)
             val name = a.optString("name")
-            if (source.apk.matches(name)) return ReleaseApk(tag, name, a.optString("browser_download_url"), a.optLong("size"))
+            if (source.apk.matches(name)) {
+                return ReleaseApk(tag, name, a.optString("browser_download_url"), a.optLong("size"), release.optString("body").trim())
+            }
         }
         return null
     }

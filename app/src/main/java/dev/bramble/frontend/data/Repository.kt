@@ -377,26 +377,59 @@ class Repository(private val context: Context) {
     /** Downloads the newest release APK and opens Android's installer, which asks the user. */
     fun install(emu: Emulator) {
         val source = Presets.releaseSource(emu.id) ?: return
-        val current = _downloads.value[emu.id]
+        installFrom(emu.id, emu.name, source, _updates.value[emu.id])
+    }
+
+    /** Bramble's own update: the same download, check and installer as the emulators'. */
+    fun installSelf() {
+        val apk = _selfUpdate.value ?: return
+        installFrom(Presets.SELF_ID, "Bramble", Presets.selfRelease, apk)
+    }
+
+    private fun installFrom(id: String, name: String, source: ReleaseSource, known: ReleaseApk?) {
+        val current = _downloads.value[id]
         if (current is DownloadState.Checking || current is DownloadState.Downloading) return
         scope.launch {
-            setDownload(emu.id, DownloadState.Checking)
+            setDownload(id, DownloadState.Checking)
             try {
-                val apk = _updates.value[emu.id] ?: downloader.newest(source)
-                setDownload(emu.id, DownloadState.Downloading(apk.tag, 0, apk.size))
-                val file = downloader.download(emu.id, apk) { done, total ->
-                    setDownload(emu.id, DownloadState.Downloading(apk.tag, done, total))
+                val apk = known ?: downloader.newest(source)
+                setDownload(id, DownloadState.Downloading(apk.tag, 0, apk.size))
+                val file = downloader.download(id, apk) { done, total ->
+                    setDownload(id, DownloadState.Downloading(apk.tag, done, total))
                 }
-                // Never hand anything else to the installer than the emulator's own package.
+                // Never hand anything else to the installer than the app's own package.
                 if (downloader.packageOf(file) != source.packageName) {
                     file.delete()
-                    error(Txt.get(R.string.download_wrong_apk, emu.name))
+                    error(Txt.get(R.string.download_wrong_apk, name))
                 }
-                handOff(emu.id, apk.tag, file)
+                handOff(id, apk.tag, file)
             } catch (e: Exception) {
-                setDownload(emu.id, DownloadState.Failed(e.message ?: Txt.get(R.string.download_failed, emu.name)))
+                setDownload(id, DownloadState.Failed(e.message ?: Txt.get(R.string.download_failed, name)))
             }
         }
+    }
+
+    // --- Bramble's own updates ---
+
+    private val _selfUpdate = MutableStateFlow<ReleaseApk?>(null)
+
+    /** A Bramble release newer than this one. Only the release build looks: a debug build is another package. */
+    val selfUpdate: StateFlow<ReleaseApk?> = _selfUpdate.asStateFlow()
+
+    /** The release the user chose to skip: it isn't offered on start again, only in Settings. */
+    val skippedSelfUpdate: String? get() = prefs.getString(KEY_SKIPPED_SELF, null)
+
+    fun skipSelfUpdate(tag: String) = prefs.edit().putString(KEY_SKIPPED_SELF, tag).apply()
+
+    private fun checkSelf(): ReleaseApk? {
+        val source = Presets.selfRelease
+        if (context.packageName != source.packageName) return null
+        val installed = apps.versionName(source.packageName) ?: return null
+        val newest = runCatching { downloader.newest(source) }.getOrNull() ?: return _selfUpdate.value
+        if (EmulatorDownloader.compareVersions(newest.tag, installed) > 0) return newest
+        // Up to date: the APK of an earlier update isn't needed any more.
+        java.io.File(java.io.File(context.cacheDir, EmulatorDownloader.DIR), Presets.SELF_ID).deleteRecursively()
+        return null
     }
 
     private fun handOff(id: String, tag: String, file: java.io.File) {
@@ -450,6 +483,7 @@ class Repository(private val context: Context) {
                     if (EmulatorDownloader.compareVersions(newest.tag, installed) > 0) found[e.id] = newest
                 }
                 _updates.value = found
+                _selfUpdate.value = checkSelf()
                 prefs.edit().putLong(KEY_LAST_CHECK, System.currentTimeMillis()).apply()
             } finally {
                 _checkingUpdates.value = false
@@ -713,6 +747,7 @@ class Repository(private val context: Context) {
         const val MIN_SESSION = 20_000L
         const val MAX_CLOCK_SESSION = 6 * 60 * 60 * 1000L
         const val KEY_LAST_CHECK = "last_update_check"
+        const val KEY_SKIPPED_SELF = "skipped_self_update"
         const val UPDATE_INTERVAL = 6 * 60 * 60 * 1000L
     }
 
